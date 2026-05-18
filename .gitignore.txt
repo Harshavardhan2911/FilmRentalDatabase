@@ -1,0 +1,12 @@
+# SQL Server
+*.mdf
+*.ldf
+*.ndf
+
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Logs
+*.log
